@@ -411,84 +411,256 @@
         }
 
         /* ========== RESPONSIVE ========== */
-        @media (max-width: 768px) {
+        @media (max-width: 1100px) {
             header {
-                padding: 12px 24px;
-                flex-wrap: wrap;
+                padding: 10px 24px;
             }
 
             nav {
-                gap: 20px;
-                justify-content: flex-start;
+                gap: 16px;
+                margin-left: 12px;
             }
 
             nav a {
-                font-size: 12px;
-            }
-
-            .hero {
-                padding: 12px 24px 32px;
-            }
-
-            .hero-title {
-                font-size: 36px;
-            }
-
-            .hero-title-cn {
-                font-size: 20px;
-            }
-
-            .hero-image {
-                height: 250px;
-            }
-
-            .hero-image::before {
-                border-width: 60px 60px 0 0;
-            }
-
-            .breadcrumb {
-                padding: 12px 24px;
-                font-size: 12px;
-            }
-
-            .tab-container {
-                padding: 0 24px;
-            }
-
-            .faq-container {
-                padding: 0 24px 40px;
-            }
-
-            .faq-category-title {
-                font-size: 18px;
-            }
-
-            .faq-header {
-                min-height: 64px;
-                padding: 16px 8px;
-            }
-
-            .faq-q,
-            .faq-q-text {
-                font-size: 16px;
-            }
-
-            .faq-item.open .faq-answer {
-                padding: 0 8px 16px 50px;
-            }
-
-            .faq-header {
-                flex-direction: column;
-                gap: 12px;
-            }
-
-            .faq-item.open .faq-answer {
-                padding: 0 24px 20px 24px;
+                font-size: 14px;
             }
 
             .cta-btn {
-                padding: 10px 20px;
+                padding: 10px 16px;
+                font-size: 13px;
+            }
+
+            .hero-title {
+                font-size: 72px;
+            }
+
+            .hero-title-cn {
+                font-size: 34px;
+            }
+
+            .breadcrumb,
+            .faq-container {
+                padding-left: 32px;
+                padding-right: 32px;
+            }
+
+            .tab-container {
+                padding-left: 32px;
+                padding-right: 32px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            body {
+                overflow-x: hidden;
+            }
+
+            header {
+                min-height: 0;
+                padding: 10px 16px 12px;
+                display: grid;
+                grid-template-columns: auto 1fr;
+                gap: 8px 12px;
+                align-items: center;
+            }
+
+            .logo-wrap {
+                width: 82px;
+                height: 54px;
+            }
+
+            nav {
+                grid-column: 1 / -1;
+                grid-row: 2;
+                width: 100%;
+                margin: 0;
+                padding: 4px 0 2px;
+                gap: 22px;
+                overflow-x: auto;
+                overscroll-behavior-inline: contain;
+                scrollbar-width: thin;
+            }
+
+            nav a {
+                flex: 0 0 auto;
+                font-size: 13px;
+            }
+
+            .cta-btn {
+                justify-self: end;
+                padding: 9px 14px;
                 font-size: 12px;
+                gap: 6px;
+            }
+
+            .cta-btn::after {
+                font-size: 16px;
+            }
+
+            .hero {
+                padding: 16px 16px 24px;
+            }
+
+            .hero-text {
+                margin-left: 0;
+                padding: 0;
+            }
+
+            .hero-title {
+                font-size: 48px;
+                line-height: 1.05;
+                overflow-wrap: anywhere;
+            }
+
+            .hero-title-cn {
+                max-width: 100%;
+                margin-top: 8px;
+                font-size: 26px;
+                line-height: 1.35;
+                overflow-wrap: anywhere;
+            }
+
+            .hero-image {
+                width: 100%;
+                height: 260px;
+                margin-top: 12px;
+            }
+
+            .scroll-badge {
+                right: 12px;
+                width: 36px;
+                height: 36px;
+                font-size: 17px;
+            }
+
+            .breadcrumb {
+                padding: 10px 16px;
+                font-size: 12px;
+                overflow-wrap: anywhere;
+            }
+
+            .tab-container {
+                margin: 24px auto;
+                padding: 0 16px;
+            }
+
+            .tab-buttons {
+                width: 100%;
+                margin-bottom: 24px;
+            }
+
+            .btn-tab {
+                min-height: 56px;
+                padding: 12px 10px;
+                font-size: 14px;
+                white-space: normal;
+                line-height: 1.35;
+            }
+
+            .faq-container {
+                padding: 0 16px 40px;
+            }
+
+            .faq-category {
+                margin-bottom: 30px;
+            }
+
+            .faq-category-title {
+                padding-bottom: 9px;
+                font-size: 18px;
+                line-height: 1.45;
+            }
+
+            .faq-header {
+                min-height: 62px;
+                padding: 15px 4px;
+                align-items: flex-start;
+                gap: 8px;
+            }
+
+            .faq-q {
+                min-width: 34px;
+                font-size: 16px;
+                line-height: 1.5;
+            }
+
+            .faq-q-text {
+                min-width: 0;
+                font-size: 16px;
+                line-height: 1.55;
+                overflow-wrap: anywhere;
+            }
+
+            .faq-toggle {
+                width: 20px;
+                height: 20px;
+                font-size: 20px;
+            }
+
+            .faq-item.open .faq-answer {
+                max-height: 900px;
+                padding: 0 28px 18px 42px;
+            }
+
+            .faq-answer-text {
+                font-size: 14px;
+                line-height: 1.75;
+                overflow-wrap: anywhere;
+            }
+        }
+
+        @media (max-width: 420px) {
+            header {
+                grid-template-columns: 70px 1fr;
+                padding-left: 12px;
+                padding-right: 12px;
+            }
+
+            .logo-wrap {
+                width: 70px;
+                height: 48px;
+            }
+
+            .cta-btn {
+                max-width: 190px;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+
+            .hero-title {
+                font-size: 40px;
+            }
+
+            .hero-title-cn {
+                font-size: 23px;
+            }
+
+            .hero-image {
+                height: 210px;
+            }
+
+            .tab-buttons {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .btn-tab {
+                font-size: 13px;
+                padding: 10px 6px;
+            }
+
+            .faq-q {
+                min-width: 31px;
+                font-size: 15px;
+            }
+
+            .faq-q-text {
+                font-size: 15px;
+            }
+
+            .faq-item.open .faq-answer {
+                padding-left: 39px;
+                padding-right: 4px;
             }
         }
     </style>
